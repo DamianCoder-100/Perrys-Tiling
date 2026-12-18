@@ -1,3 +1,4 @@
+
 @font-face {
   font-family: 'MyFontLogo';
   src: url('fonts/Bonheur_Royale/BonheurRoyale-Regular.ttf') format('truetype');
@@ -26,6 +27,10 @@
   font-style: italic;
 }
 
+
+/* =========================
+   LUXURY DESIGN SYSTEM
+========================= */
 /* Remove Bootstrap's default border and background */
 .navbar-toggler {
   border: none;
@@ -86,7 +91,10 @@
 html {
   scroll-behavior: smooth;
 }
+body{
+  background-color: #f7f7f2;
 
+}
 .section {
   opacity: 0;
   transform: translateY(30px);
@@ -111,12 +119,27 @@ html {
 
 .logo {
   font-family: 'MyFontLogo';
-  font-size: 4rem;
-  /* font-weight: bold; */
-  color: #ecd2a3;
+  font-size: 3.5rem;
+  color: hsl(39, 66%, 78%);
   text-decoration: none;
 
+
 }
+.logo-image {
+  height: 100px;
+  width: auto;
+  margin-left: 10px;
+  margin-right: 10px;
+  transition: transform 0.3s ease;
+  filter: drop-shadow(2px 4px 6px black);
+
+}
+
+.logo-image.shrink {
+  transform: scale(0.75);
+}
+
+
 
 .nav-link::after {
   content: "";
@@ -147,6 +170,21 @@ html {
   transition: background-image 1s ease-in-out, transform 2.5s ease;
 }
 
+.hero-bg-color {
+  position: relative;
+}
+
+.hero-bg-color::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+}
+
+.hero-bg-color .container {
+  position: relative;
+  z-index: 2;
+}
 /* Desktop first - show desktop button by default */
 .mobile-only {
   display: none;
@@ -231,6 +269,33 @@ html {
   padding: 80px 0;
 }
 
+
+.why-choose-us h5::before {
+  content: "✓";
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  margin-right: 10px;
+  /* background: #878787; */
+  color: #ecc900;
+  /* border-radius: 50%; */
+  font-size: 24px;
+  font-weight: bold;
+  line-height: 1;
+}
+
+
+
+@media (max-width: 770px){
+  .why-choose-us{
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+  }
+}
+
 .why-choose-us::before {
   content: "";
   position: absolute;
@@ -243,12 +308,15 @@ html {
   position: relative;
   z-index: 1;
   color: white;
+
 }
 
 .why-choose-us h5 {
   margin-bottom: 10px;
   font-weight: 600;
+  color: #ffffff;
 }
+
 
 .why-choose-us p {
   font-size: 14px;
@@ -264,8 +332,167 @@ html {
 }
 
 
-/* SERVICE SECTION */
 
+
+/* ==========================================================================
+TESTIMONIALS SECTION
+========================================================================== */
+
+.testimonial-section {
+    padding: 60px 20px;
+    background: #f8f9fa;
+    text-align: center;
+}
+
+.testimonial-container {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+    min-height: 280px;
+    overflow: hidden;
+}
+
+.testimonial-item {
+    position: absolute;
+    width: 100%;
+    left: 0;
+    top: 0;
+
+    transform: translate3d(0, 0, 0);
+    will-change: transform, opacity;
+}
+
+/* Image */
+.testimonial-image {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 8px;
+}
+
+/* Name */
+.testimonial-name,
+.testimonial-item h3 {
+    font-size: 1.2rem;
+    color: #222;
+    margin: 2px 0;
+}
+
+/* Role */
+.testimonial-role {
+    font-size: 0.9rem;
+    color: #777;
+    margin-bottom: 8px;
+}
+
+/* Stars */
+.testimonial-stars {
+    color: #d4af37;
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+/* Text */
+.testimonial-text {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #555;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* DOTS */
+.testimonial-dots {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    background: #ccc;
+    border-radius: 50%;
+    display: inline-block;
+    margin: 0 5px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.dot.active {
+    background: #d4af37;
+    transform: scale(1.2);
+}
+
+
+/* =========================
+   FILTER BUTTON WRAPPER
+========================= */
+.text-center.mb-4 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px 0;
+}
+
+/* =========================
+   BASE BUTTON STYLE
+========================= */
+.text-center.mb-4 button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #f1f1f1;
+    color: #333;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    text-transform: capitalize;
+  
+}
+
+/* =========================
+   HOVER STATE
+========================= */
+.text-center.mb-4 button:hover {
+    background-color: #e2e2e2;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+/* =========================
+   ACTIVE STATE
+========================= */
+.text-center.mb-4 button.active {
+    background-color:  #edc900;
+    color: #000000;
+    /* box-shadow: 0 6px 14px rgba(0, 123, 255, 0.35); */
+    transform: translateY(-1px);
+}
+
+/* =========================
+   CLICK FEEL
+========================= */
+.text-center.mb-4 button:active {
+    transform: scale(0.96);
+}
+
+/* =========================
+   FOCUS (ACCESSIBILITY)
+========================= */
+.text-center.mb-4 button:focus {
+    outline: none;
+    /* box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25); */
+}
+
+
+/* =========================
+   SERVICE SECTION
+========================= */
 .bathroom-tiling1 {
   width: 100%;
   height: 450px;
@@ -276,7 +503,7 @@ html {
   position: relative;
   background-image: url("pictures/architectural-blueprints.jpg");
   background-size: cover;
-  background-position: center;
+  background-position: center 70%;
   background-repeat: no-repeat;
   color: white;
 }
@@ -294,6 +521,7 @@ html {
 .process-section .container {
   position: relative;
   z-index: 1;
+   
 }
 
 .process-section h5 {
@@ -317,31 +545,42 @@ html {
 
 
 
-/* Gallery Section */
-
+/* =========================
+   GALLERY IMAGE
+========================= */
 .gallery-img {
   cursor: pointer;
   transition: transform 0.3s ease;
   width: 100%;
-  aspect-ratio: 1 / 1;
-  overflow: hidden;
-  position: relative;
-  border-radius: 8px;
   height: 350px;
   object-fit: cover;
+  border-radius: 8px;
 }
 
 .gallery-img:hover {
   transform: scale(1.05);
 }
 
-
+/* =========================
+   MODAL BODY (FIXED - NO DUPLICATES)
+========================= */
 .modal-body {
   padding: 20px;
+  height: 500px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
 
-
+/* =========================
+   LIGHTBOX IMAGE
+========================= */
 #lightboxImage {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
   transition: transform 0.3s ease;
 }
 
@@ -349,101 +588,57 @@ html {
   transform: scale(1.02);
 }
 
-
-/* Fix modal width */
+/* =========================
+   MODAL SIZE
+========================= */
 .modal-dialog {
   max-width: 800px;
-  /* you can adjust: 700px, 900px, etc */
-  /* max-height: 400px; */
 }
 
-/* Fix modal height and center content */
-.modal-body {
-  height: 500px;
-  /* fixed height */
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  padding: 30px;
-}
-
-.modal-img {
-  max-width: 100%;
-  max-height: 70vh;
-  object-fit: contain;
-}
-
+/* =========================
+   CAPTION
+========================= */
 .caption {
   margin-top: 12px;
   text-align: center;
   max-width: 100%;
 }
 
-/* Make image fit inside without breaking */
-#lightboxImage {
-  max-width: 100%;
-  max-height: 100%;
-  object-fit: contain;
-}
-
-
-
-.kitchen-1 {
-  width: 100%;
-  height: 450px;
-  object-fit: cover;
-}
-
-.stairs {
-  width: 100%;
-  height: 450px;
-  object-fit: cover;
-}
-
-.tile-stairs2 {
-  width: 100%;
-  height: 450px;
-  object-fit: cover;
-}
-
-.tile-design {
-  width: 100%;
-  height: 450px;
-  object-fit: cover;
-}
-
-.repair-floor {
-  width: 100%;
-  height: 450px;
-  object-fit: cover;
-}
-
+/* ========================================
+   SPECIAL IMAGE CLASSES (SIMPLIFIED)
+=========================================== */
+.kitchen-1,
+.stairs,
+.tile-stairs2,
+.tile-design,
+.repair-floor,
 .kitchen6 {
   width: 100%;
   height: 450px;
   object-fit: cover;
 }
 
-.bathroom6 {
-  width: 100%;
-  height: 350px;
-  object-fit: cover;
-}
-
+.bathroom6,
 .floor-tiling {
   width: 100%;
   height: 350px;
   object-fit: cover;
 }
 
+#galleryGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
 
-/* CONTACT SECTION */
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
 .hide-on-contact {
   visibility: hidden;
 }
-
 
 .popup {
   position: fixed;
@@ -471,6 +666,38 @@ html {
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
 
 }
+
+
+/* ====================================
+            PATTERN SECTION
+======================================== */
+.card-hover-effect {
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+.card-hover-effect:hover {
+  transform: translateY(-4px);
+}
+.project-color{
+  background-color: #1a5d86;
+  color: #fff!important;
+}
+
+.card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.card-link .card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  cursor: pointer;
+}
+
+.card-link .card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
 
 /* Overlay background */
 .popup {
@@ -576,7 +803,7 @@ html {
 }
 
 /* SOCIAL MEDIA ICONS */
-.fb-logo {
+/* .fb-logo {
   width: 70px;
   margin-top: 10px;
 }
@@ -595,11 +822,27 @@ html {
 .indeed-logo {
   width: 70px;
   margin-top: 10px;
+} */
+
+
+
+.top-corners {
+    border-radius: 5px;
+   
+}
+
+.fb-logo,
+.x-logo,
+.gram-logo,
+.indeed-logo,
+.whatsApp-float {
+    width: auto;
+    height: 40px;
 }
 
 .whatsApp-float {
-  width: 70px;
-  margin-top: 10px;
+     width: auto;
+    height: 40px;
   display: none;
 }
 
@@ -638,7 +881,7 @@ html {
 }
 
 .btn-dark:hover {
-  background-color: #a8832f;
+  background-color: #976d0c;
 }
 
 /* FOOTER SESSION */
@@ -783,3 +1026,25 @@ footer p {
 
   }
 }
+
+
+@media (max-width: 992px) {
+    #galleryGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    #galleryGrid {
+        grid-template-columns: 1fr;
+    }
+
+    
+  }
+
+
+.logo-facebook-yellow {
+  /* Targets the blue channels and shifts them directly into a golden-yellow hue */
+  filter: hue-rotate(145deg) saturate(2.5) brightness(1.1);
+}
+

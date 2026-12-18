@@ -1,0 +1,84 @@
+{
+  "straight": {
+    "title": "Grid / Straight Lay Pattern",
+    "multiplierDisplay": "5% to 7%",
+    "heroImage": "pictures/patterns/straight-lay-hero.jpg",
+    "exampleImage": "pictures/patterns/straight-1.jpg",
+    "exampleImage2": "pictures/patterns/straight-2.jpg",
+    "exampleImage3": "pictures/patterns/straight-3.jpg",
+    "description": "The straight lay pattern is the most traditional layout style available. Tiles are arranged end-to-end parallel to the surrounding walls, establishing an unbroken linear grid structure.",
+    "bestUsedFor": "Perfect for large format floor tiles or clean, modern minimalism where you want the visual focus entirely directed toward the raw color variations and texture profile of the chosen tile itself.",
+    "difficulty": "Beginner-friendly layout alignment, but requires highly flat surface prep to avoid subtle tile lip variations."
+  },
+
+  "offset": {
+    "title": "Offset / Running Bond Pattern",
+    "multiplierDisplay": "10%",
+    "heroImage": "pictures/kitchen_two.jpeg",
+    "exampleImage": "pictures/running1.png",
+    "exampleImage2": "pictures/offset_2.png",
+    "exampleImage3": "pictures/offset_3.png",
+    "description": "Commonly referred to as a brick lay setup, each horizontal row is systematically offset by a half or third-tile fraction width relative to the layer passing directly beneath it.",
+    "bestUsedFor": "An excellent layout solution for rectangular ceramic wall subways, kitchen backsplashes, and modern interlocking wood-plank floor designs.",
+    "difficulty": "Moderate alignment precision required along structural intersection corners."
+  },
+
+  "diagonal": {
+    "title": "Diagonal Tile Layout Pattern",
+    "multiplierDisplay": "15%",
+    "heroImage": "pictures/diamond1.png",
+    "exampleImage": "pictures/diamond3.png",
+    "exampleImage2": "pictures/diamond2.png",
+    "exampleImage3": "pictures/diagonal.png",
+    "description": "The diagonal layout rotates a traditional straight-lay grid pattern by 45 degrees relative to the room walls. This creates visual movement, breaks up long straight sightlines, and can make smaller rooms feel significantly larger and more open.",
+    "bestUsedFor": "Bathrooms, foyers, hallways, entryways, kitchens, and smaller rooms where additional visual depth and dimension are desired.",
+    "difficulty": "Intermediate to advanced installation. Requires accurate room centerline layout, numerous perimeter cuts, and careful planning to maintain balanced borders along all walls."
+  },
+
+  "hex": {
+    "title": "Hexagon Tile Pattern",
+    "multiplierDisplay": "12% - 15%",
+    "heroImage": "pictures/hex_wireframe.png",
+    "exampleImage": "pictures/hex-pic.jpeg",
+    "exampleImage2": "pictures/hex-2.jpg",
+    "exampleImage3": "pictures/hex-3.jpg",
+    "description": "The hexagon pattern uses six-sided tiles arranged in an interlocking honeycomb layout. This geometric design creates visual movement and adds architectural interest to both floors and walls while maintaining a balanced, symmetrical appearance.",
+    "bestUsedFor": "Bathroom floors, shower walls, kitchen backsplashes, laundry rooms, accent walls, and contemporary commercial spaces. Hexagon tiles work especially well in modern and Scandinavian-inspired designs.",
+    "difficulty": "Moderate to advanced. Requires careful layout planning to maintain consistent alignment along walls, corners, and transitions. Additional cutting is often required around room perimeters and fixtures."
+  },
+
+  "herringbone": {
+    "title": "Elegant Herringbone Pattern",
+    "multiplierDisplay": "15%",
+    "heroImage": "pictures/Herringbone2.png",
+    "exampleImage": "pictures/herringbone1.png",
+    "exampleImage2": "pictures/herringbone-pool.png",
+    "exampleImage3": "pictures/harringbone-bath.png",
+    "bestUsedFor": "High-impact accent feature walls, premium walk-in master shower corridors, or luxury focal point entryways.",
+    "difficulty": "Advanced skill rating. Demands high volume of intricate diagonal cuts and rigorous line alignment validation."
+  },
+
+  "basketweave": {
+    "title": "Basketweave Pattern",
+    "multiplierDisplay": "10% - 12%",
+    "heroImage": "pictures/basket1.png",
+    "exampleImage": "pictures/basket2.png",
+    "exampleImage2": "pictures/basket3.png",
+    "exampleImage3": "pictures/basketweave.png",
+    "description": "The Basketweave pattern creates the appearance of woven strips, giving floors and walls a timeless, elegant look. This classic layout adds texture and visual interest while complementing both traditional and modern interiors.",
+    "bestUsedFor": "Bathrooms, entryways, fireplace surrounds, laundry rooms, feature walls, kitchens, and other spaces where a decorative, classic design is desired.",
+    "difficulty": "Moderate. Careful planning and precise alignment are required to maintain the woven effect throughout the installation, especially around room edges and obstacles."
+  },
+
+  "chevron": {
+    "title": "Continuous Zig-Zag Chevron Pattern",
+    "multiplierDisplay": "15% - 20%",
+    "heroImage": "pictures/chevron2.png",
+    "exampleImage": "pictures/chevron.png",
+    "exampleImage2": "pictures/chevron3.png",
+    "exampleImage3": "pictures/chevron1.png",
+    "description": "Utilizes individual tile planks cut precisely on an angle to form a continuous, seamless zig-zag line. Creates an upscale geometric focal point on feature walls.",
+    "bestUsedFor": "Modern accent walls, luxury master baths, and contemporary commercial space flooring.",
+    "difficulty": "High difficulty rating. Every single cut must match perfectly to maintain the sharp zig-zag points down the center lines."
+  }
+}

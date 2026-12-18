@@ -20,12 +20,15 @@
   <!-- 🔹 NAVBAR -->
 
 
-  <!-- 🔹 NAVBAR -->
+ <!-- 🔹 NAVBAR -->
   <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
     <div class="container">
-      <a class="logo" href="index.html">Perry's Tiling</a>
+      <a class="logo" href="index.html">
+        <img class="logo-image" src="pictures/perry-logo2026.png" alt="Perry's Tiling Logo">
+      </a>
 
-      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+        aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
 
@@ -35,20 +38,26 @@
           <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
           <li class="nav-item"><a class="nav-link active" href="services.html">Services</a></li>
           <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="patterns.html">Patterns</a></li>
           <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
         </ul>
-        <a href="contact.html" class="hide-quote  btn btn-warning ms-3">Get a Quote</a>
+        <a href="contact.html" class="hide-quote btn btn-warning ms-3">Get a Quote</a>
       </div>
     </div>
   </nav>
 
-  <!-- 🔹 HEADER -->
-  <section class="bg-dark text-white text-center p-5">
+   <!-- 🔹 HEADER -->
+   <section class="bg-dark hero-bg-color text-white text-center p-5"
+    style="background: url('pictures/3d-rendering-modern-wood-stone-white-bathroom (1).jpg')center 80% /cover no-repeat;">
     <div class="container">
       <h1 class="display-5 fw-bold">Our Services</h1>
       <p class="lead">Professional tiling solutions for every space</p>
+      <p class="mb-1">Email: <a href="mailto:perrystiling@gmail.com" class="text-white"
+          style="text-decoration: none;">perrystilingja@gmail.com</a></p>
+      <p class="mb-3">Phone: <a href="tel:+18768173377" class="text-white" style="text-decoration: none;">1(876)
+          817-3377</a></p>
       <a href="contact.html" class="desk-top-only btn btn-warning btn-lg">Get a Quote</a>
-      <a href="contact.html" class="mobile-only btn btn-warning btn-lg">Get a Quote</a>
+      <a href="contact.html" class="mobile-only btn btn-warning btn-lg" aria-hidden="true" tabindex="-1">Get a Quote</a>
     </div>
   </section>
 
@@ -60,7 +69,8 @@
         <!-- Service 1 -->
         <div class="col-md-4 mb-4">
           <div class="card h-100">
-            <img class="bathroom-tiling1" src="pictures/neon-robot-vacuum-cleaner.jpg" class="card-img-top">
+            <img src="pictures/neon-robot-vacuum-cleaner.jpg" class="card-img-top bathroom-tiling1" loading="lazy"
+              alt="Floor Tiling">
             <div class="card-body">
               <h5>Floor Tiling</h5>
               <p>Durable and precise floor installations for homes and businesses.</p>
@@ -71,7 +81,7 @@
         <!-- Service 2 -->
         <div class="col-md-4 mb-4">
           <div class="card h-100">
-            <img class="bathroom-tiling1" src="pictures/bathromm6.png" class="card-img-top">
+            <img src="pictures/bathromm6.png" class="card-img-top bathroom-tiling1" loading="lazy" alt="Wall Tiling">
             <div class="card-body">
               <h5>Wall Tiling</h5>
               <p>Modern wall designs with clean and smooth finishes.</p>
@@ -82,8 +92,8 @@
         <!-- Service 3 -->
         <div class="col-md-4 mb-4">
           <div class="card h-100">
-            <img class="bathroom-tiling1" src="pictures/3d-rendering-modern-wood-stone-white-bathroom.jpg"
-              class="card-img-top">
+            <img src="pictures/3d-rendering-modern-wood-stone-white-bathroom.jpg" class="card-img-top bathroom-tiling1"
+              loading="lazy" alt="Bathroom Renovation">
             <div class="card-body">
               <h5>Bathroom Renovation</h5>
               <p>Complete bathroom transformations with quality craftsmanship.</p>
@@ -94,7 +104,8 @@
         <!-- Service 4 -->
         <div class="col-md-4 mb-4">
           <div class="card h-100">
-            <img class="bathroom-tiling1" src="pictures/kitchen6.png" class="card-img-top">
+            <img src="pictures/kitchen6.png" class="card-img-top bathroom-tiling1" loading="lazy"
+              alt="Kitchen Backsplash">
             <div class="card-body">
               <h5>Kitchen Backsplash</h5>
               <p>Stylish backsplash designs to upgrade your kitchen space.</p>
@@ -105,7 +116,8 @@
         <!-- Service 5 -->
         <div class="col-md-4 mb-4">
           <div class="card h-100">
-            <img class="bathroom-tiling1" src="pictures/tile-design.png" class="card-img-top">
+            <img src="pictures/tile-design.png" class="card-img-top bathroom-tiling1" loading="lazy"
+              alt="Custom Tile Designs">
             <div class="card-body">
               <h5>Custom Tile Designs</h5>
               <p>Unique tile layouts tailored to your vision.</p>
@@ -116,14 +128,14 @@
         <!-- Service 6 -->
         <div class="col-md-4 mb-4">
           <div class="card h-100">
-            <img class="bathroom-tiling1" src="pictures/repair-floor.png" class="card-img-top">
+            <img src="pictures/repair-floor.png" class="card-img-top bathroom-tiling1" loading="lazy"
+              alt="Repairs & Maintenance">
             <div class="card-body">
               <h5>Repairs & Maintenance</h5>
               <p>Fix broken tiles and restore surfaces to like-new condition.</p>
             </div>
           </div>
         </div>
-
       </div>
     </div>
   </section>
@@ -163,35 +175,99 @@
     <a href="contact.html" class="btn btn-warning btn-lg mt-3">Get a Quote</a>
   </section>
 
-  <!-- 🔹 FOOTER -->
-  <footer class="bg-black text-white text-center py-5">
-    <p>&copy; 2026 Perry's Tiling. All rights reserved.</p>
-    <a  href="https://api.whatsapp.com/send?phone=18768173377&text=Hi%20Perrys%20Tiling%2C%20I%20need%20a%20quote"
-        target="_blank" class="whatsapp-btn">
+<!-- 🔹 FOOTER -->
+<footer class="bg-black text-white text-center py-5">
+  <div class="container">
+
+    <p class="mb-2">&copy; 2026 Perry's Tiling. All rights reserved.</p>
+
+    <p class="mb-1">
+      Phone:
+      <a href="tel:+18768173377" class="text-white text-decoration-none">
+        +1 (876) 817-3377
+      </a>
+    </p>
+
+    <p class="mb-4">
+      Email:
+      <a href="mailto:perrystilingja@gmail.com"
+         class="text-white text-decoration-none">
+        perrystilingja@gmail.com
+      </a>
+    </p>
+
+    <!-- WhatsApp Button -->
+    <a href="https://api.whatsapp.com/send?phone=18768173377&text=Hi%20Perrys%20Tiling%2C%20I%20need%20a%20quote"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="whatsapp-btn">
+
       <div class="hover-panel">
         <span class="label">Chat with us</span>
       </div>
-      <img src="pictures/whatsApp2.png" alt="whatsApp" class="whatsApp-logo">
+
+      <img src="pictures/whatsApp2.png"
+           alt="WhatsApp"
+           class="whatsApp-logo"
+           loading="lazy">
     </a>
+
+    <!-- Social Icons -->
     <div class="flex-social-media-icons">
-      <a class="fb-logo" href="https://www.facebook/share/1Cbyq9t6Wj/">
-        <img class="fb-logo" src="pictures/FaceBooK.png" alt="Facebook">
+
+      <a href="https://www.facebook.com/share/1CorVYTHqJ/"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="Perry's Tiling on Facebook">
+        <img src="pictures/Facebookyellow.png"
+             alt="Facebook"
+             class="fb-logo"
+             loading="lazy">
       </a>
-      <a class="gram-logo" href="">
-        <img class="x-logo" src="pictures/xx.png" alt="x">
+
+      <a href="https://x.com/WayneMille76515"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="Perry's Tiling on X">
+        <img src="pictures/Xyellow.png"
+             alt="X"
+             class="x-logo"
+             loading="lazy">
       </a>
-      <a class="gram-logo" href="">
-        <img class="gram-logo" src="pictures/insta-gram.png" alt="Instagram">
+
+      <a href="https://www.instagram.com/damianlewis494?igsh=dzc2M3lsbnRhN2Jp"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="Perry's Tiling on Instagram">
+        <img src="pictures/instayellow.png"
+             alt="Instagram"
+             class="gram-logo"
+             loading="lazy">
       </a>
-      <a class="indeed-logo" href="">
-        <img class="indeed-logo" src="pictures/indeed.png" alt="Indeed">
+
+      <a href=""
+         aria-label="Indeed profile coming soon">
+        <img src="pictures/IndeedYellow.png"
+             alt="Indeed"
+             class="indeed-logo"
+             loading="lazy">
       </a>
-      <a class="whatsApp-float " href="https://api.whatsapp.com/send?phone=18768173377&text=Hi%20Perrys%20Tiling%2C%20I%20need%20a%20quote"
-        target="_blank" class="whatsapp-btn">
-        <img class="whatsApp-float" src="pictures/whatsApppp.png" alt="whatsApp">
+
+      <a href="https://api.whatsapp.com/send?phone=18768173377&text=Hi%20Perrys%20Tiling%2C%20I%20need%20a%20quote"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="Chat with Perry's Tiling on WhatsApp">
+
+        <img src="pictures/WhatsAppYellow.png"
+             alt="WhatsApp"
+             class="whatsApp-float"
+             loading="lazy">
       </a>
+
     </div>
-  </footer>
+
+  </div>
+</footer> 
 
   <!-- Bootstrap JS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
